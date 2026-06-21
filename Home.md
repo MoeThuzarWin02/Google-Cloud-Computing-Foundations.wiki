@@ -21,7 +21,3 @@ The portfolio documents:
 - Module 2 – Infrastructure in Google Cloud
 - Module 3 – Networking & Security in Google Cloud
 - Module 4 – Data, ML & AI in Google Cloud
-
-## GitHub Wiki
-
-Please refer to the Wiki for detailed learning progress.
