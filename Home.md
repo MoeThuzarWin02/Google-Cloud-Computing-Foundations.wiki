@@ -1,13 +1,27 @@
 # Google Cloud Computing Foundations Portfolio
 
-Welcome to my Google Cloud portfolio.
+Student Name:
+Student ID:
 
-This Wiki documents my progress in completing the Google Cloud Computing Foundations labs.
+## About
 
-## Modules
+This repository contains my work for the Google Cloud Computing Foundations Certificate.
 
-- Module 1: Cloud Fundamentals
-- Module 2: Infrastructure
-- Module 3: Networking & Security
-- Module 4: Data, ML & AI
-- Challenges & Learnings
+The portfolio documents:
+
+- 23 Google Cloud Labs
+- Screenshots
+- Reflections
+- Configurations
+- Learning progress
+
+## Repository Structure
+
+- Module 1 – Cloud Computing Fundamentals
+- Module 2 – Infrastructure in Google Cloud
+- Module 3 – Networking & Security in Google Cloud
+- Module 4 – Data, ML & AI in Google Cloud
+
+## GitHub Wiki
+
+Please refer to the Wiki for detailed learning progress.
