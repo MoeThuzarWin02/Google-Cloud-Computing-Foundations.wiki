@@ -35,14 +35,3 @@ The course is organized into structured progressive tracks designed to systemati
 
 ---
 
-## Practical Lab Matrix & Deployment Validation
-
-To achieve certification badges, five core hands-on sandboxes were initialized and successfully executed.
-
-### 1. A Tour of Google Cloud Hands-on Labs
-* **Core Focus:** Project isolation boundaries, default primitive permissions mapping, and manual Cloud IAM user access state mutations.
-* **Log Output Verification:**
-```text
-Provisioning Plane: Qwiklabs Orchestration Engine
-Identity Context: student-xx-xxxxxx@qwiklabs.net
-State: IAM Policy changes applied; Target project API routing verified.
