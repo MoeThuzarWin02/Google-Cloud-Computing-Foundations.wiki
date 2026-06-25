@@ -21,3 +21,6 @@ The portfolio documents:
 - Module 2 – Infrastructure in Google Cloud
 - Module 3 – Networking & Security in Google Cloud
 - Module 4 – Data, ML & AI in Google Cloud
+
+## Repository Link
+https://github.com/MoeThuzarWin02/Google-Cloud-Computing-Foundations/blob/main/README.md
